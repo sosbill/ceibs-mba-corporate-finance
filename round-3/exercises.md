@@ -11,98 +11,98 @@
 
 两个状态的单位支付今天各值 0.5 元。企业旧债面值 60 万元，到期资产原为两状态均 75 万元。等投入替代策略让资产变成 20 或 120 万元，债务条款不变，无担保和破产成本。计算资产、债权、股权价值变动并设计一项防范措施。
 
-[看解析](answers.md#r3-m01-01) · [本章](chapters/M01.md)
+[看解析](answers.md#r3-m01-01) · [本章](README.md#m01-股东价值与三张表)
 
 ### R3-M02-01
 <!-- question:R3-M02-01 -->
 
 一年与两年无风险即期年利率分别为 3% 与 5%，按年复利。求今天锁定的第二年单年远期利率，并给未来两年末依次支付 10 元、110 元的无风险合约定价。若报价 112 元且可卖空，列出套利现金流。
 
-[看解析](answers.md#r3-m02-01) · [本章](chapters/M02.md)
+[看解析](answers.md#r3-m02-01) · [本章](README.md#m02-时间价值与利率)
 
 ### R3-M03-01
 <!-- question:R3-M03-01 -->
 
 一家公司下一年每股收益 5 元，留存一半，新增资本每年永久赚 8%，原业务利润稳定，股数不变，股权成本 12%。求增长率、股价与增长机会现值。给出在模型有效区间、正留存下新增投资回报率的临界值并论证。
 
-[看解析](answers.md#r3-m03-01) · [本章](chapters/M03.md)
+[看解析](answers.md#r3-m03-01) · [本章](README.md#m03-债券与股票定价)
 
 ### R3-M04-01
 <!-- question:R3-M04-01 -->
 
 某租赁合同在今天、第 1 年末、第 2 年末依次产生 −100、+250、−154 万元的净现金流，折现率对三笔一致。求大于 −100% 的所有 IRR 及 NPV 为正的利率区间。若门槛 20%，是否接受？为什么一次软件求根可能误导？
 
-[看解析](answers.md#r3-m04-01) · [本章](chapters/M04.md)
+[看解析](answers.md#r3-m04-01) · [本章](README.md#m04-投资决策规则)
 
 ### R3-M05-01
 <!-- question:R3-M05-01 -->
 
 独立项目今天花 100 万，折旧两年各 50 万，无残值。两年末折旧前付现净收益为 25、85 万，无其他现金流。税率 25%，第一年亏损只能抵第二年利润。折现率 10%。求 NPV，并量化误用即期抵税公式的偏差。
 
-[看解析](answers.md#r3-m05-01) · [本章](chapters/M05.md)
+[看解析](answers.md#r3-m05-01) · [本章](README.md#m05-增量现金流)
 
 ### R3-M06-01
 <!-- question:R3-M06-01 -->
 
 36 家企业股票等权，β 均为 1，市场年波动率 16%。残差与市场正交，残差标准差均为 24%，两两相关系数为 0.1。推导等权平均残差方差，求组合标准差及企业数趋于无穷时的极限。
 
-[看解析](answers.md#r3-m06-01) · [本章](chapters/M06.md)
+[看解析](answers.md#r3-m06-01) · [本章](README.md#m06-组合风险与capm)
 
 ### R3-M07-01
 <!-- question:R3-M07-01 -->
 
 无债企业每年末预期经营自由现金流 80 万，永续不增长，经营资本成本 8%。借款无风险，利率 3%，企业税率 20%，税盾确定。比较永久债务 100 万和第一、二年初分别欠 100、50 万、第二年末清零时的 APV，解释差额。
 
-[看解析](answers.md#r3-m07-01) · [本章](chapters/M07.md)
+[看解析](answers.md#r3-m07-01) · [本章](README.md#m07-项目资本成本与wacc)
 
 ### R3-M08-01
 <!-- question:R3-M08-01 -->
 
 下一年 NOPAT 为 60 万，新增资本回报率 5%，WACC 为 8%。从今天起进入稳定期，比较 0% 与 2% 永续增长下的经营价值。推导增长更快却更便宜的条件。
 
-[看解析](answers.md#r3-m08-01) · [本章](chapters/M08.md)
+[看解析](answers.md#r3-m08-01) · [本章](README.md#m08-企业估值与终值)
 
 ### R3-M09-01
 <!-- question:R3-M09-01 -->
 
 项目无杠杆净现值 −1.4 万元。公平借款 60 万元，年息 8%，两年各年末还本 30 万元并按期初余额付息。税率 25%，税盾按 8% 折现。比较充分抵扣与首年税盾只能推迟至第二年全额使用两种情形，并反驳用税率乘初始本金估值。
 
-[看解析](answers.md#r3-m09-01) · [本章](chapters/M09.md)
+[看解析](answers.md#r3-m09-01) · [本章](README.md#m09-资本结构与apv)
 
 ### R3-M10-01
 <!-- question:R3-M10-01 -->
 
 现有资产真实价值 150 万元，外部按 90 万元估计。新项目要筹 30 万元，双方均认可投产后项目未来现金流的现值为 40 万元。投资者看到发股决定后，仍把现有资产估为 90 万元，按投后总价值定价。无旧债、税费或其他成本。求新股东占比和老股东净收益，验算两方增益。若可按公平条件发行无风险债务，选择哪种方式？
 
-[看解析](answers.md#r3-m10-01) · [本章](chapters/M10.md)
+[看解析](answers.md#r3-m10-01) · [本章](README.md#m10-融资与信息不对称)
 
 ### R3-M11-01
 <!-- question:R3-M11-01 -->
 
 股权内在价值 720 万元，120 万股。公司年初以每股 8 元定向回购 20 万股，现金原有税后收益率 3%。原预计净利润 72 万元，忽略其他变化。计算留守者损益与 EPS，解释方向。
 
-[看解析](answers.md#r3-m11-01) · [本章](chapters/M11.md)
+[看解析](answers.md#r3-m11-01) · [本章](README.md#m11-股利与回购)
 
 ### R3-M12-01
 <!-- question:R3-M12-01 -->
 
 原方案今天净收 6,000 元。替代方案今天付成本 12,000 元及审核费 500 元，90 天后应收 20,000 元，预计坏账率 5%。按年有效必要回报 8%、365 天折现。求增量现值和坏账临界值。若今天总可用资金仅 12,300 元，能否执行？
 
-[看解析](answers.md#r3-m12-01) · [本章](chapters/M12.md)
+[看解析](answers.md#r3-m12-01) · [本章](README.md#m12-营运资本管理)
 
 ### R3-M13-01
 <!-- question:R3-M13-01 -->
 
 A traded asset is priced at 50 and ends at 70 or 40, without distributions. K=55 and R=1.10. Replicate a European call, check its price by risk-neutral valuation, and state what would break the argument.
 
-[看解析](answers.md#r3-m13-01) · [本章](chapters/M13.md)
+[看解析](answers.md#r3-m13-01) · [本章](README.md#m13-实物期权)
 
 ### R3-M14-01
 <!-- question:R3-M14-01 -->
 
 A and B have equity values of 500 and 200. B holders receive 32% of the merged firm. With net synergy of 50, split gains. Derive the minimum synergy acceptable to A and compare with cash consideration of 240.
 
-[看解析](answers.md#r3-m14-01) · [本章](chapters/M14.md)
+[看解析](answers.md#r3-m14-01) · [本章](README.md#m14-并购与协同)
 
 
 ## Retest
@@ -112,95 +112,95 @@ A and B have equity values of 500 and 200. B holders receive 32% of the merged f
 
 全股权公司年初账面资本 200 万元。本年净利润 18 万元，年末分红 8 万元，无其他权益变化。年末除息股权价值预计 231 万元，要求年回报 10%。用分配折现和剩余收益两法估值，解释即使本年剩余收益为负，市价仍可高于期初账面的原因。
 
-[看解析](answers.md#r3-m01-02) · [本章](chapters/M01.md)
+[看解析](answers.md#r3-m01-02) · [本章](README.md#m01-股东价值与三张表)
 
 ### R3-M02-02
 <!-- question:R3-M02-02 -->
 
 物业合同第一年末付 5.2 万元，以后每年增加 4%，共 6 期，年折现率 4%。从逐项折现说明如何处理分母为零的情况。若六笔都晚一年，金额不变，求新现值。此增长率可否用于无限期？
 
-[看解析](answers.md#r3-m02-02) · [本章](chapters/M02.md)
+[看解析](answers.md#r3-m02-02) · [本章](README.md#m02-时间价值与利率)
 
 ### R3-M03-02
 <!-- question:R3-M03-02 -->
 
 两年期债券每年付息，未来两年末支付 8 和 108 元，当前年收益率 8%。求修正久期，估计收益率升至 9% 的价格，再精算并解释误差方向。假设现金流不变。
 
-[看解析](answers.md#r3-m03-02) · [本章](chapters/M03.md)
+[看解析](answers.md#r3-m03-02) · [本章](README.md#m03-债券与股票定价)
 
 ### R3-M04-02
 <!-- question:R3-M04-02 -->
 
 设备甲购入 80 万元，每年末维护 10，可用两年。乙购入 120 万元，每年末维护 5，可用三年。服务等效，寿命终了无残值，利率 10%，无税。长期同价重复采购时选谁？若只用两年且乙可在第二年末转售，求转售价的临界值。
 
-[看解析](answers.md#r3-m04-02) · [本章](chapters/M04.md)
+[看解析](answers.md#r3-m04-02) · [本章](README.md#m04-投资决策规则)
 
 ### R3-M05-02
 <!-- question:R3-M05-02 -->
 
 换机一年后停产。新机今天 150 万，旧机今天税后可卖 35 万。另占用备件资金 9 万，期末全收回。一年后新机的税后残值比旧机高 11 万元，当年可抵税折旧额比旧机多 120 万元，税率 25%，抵税可即时使用，折现率 10%。反推换机至少应节约多少税前付现成本，并解释旧机处理。
 
-[看解析](answers.md#r3-m05-02) · [本章](chapters/M05.md)
+[看解析](answers.md#r3-m05-02) · [本章](README.md#m05-增量现金流)
 
 ### R3-M06-02
 <!-- question:R3-M06-02 -->
 
 市场预期超额收益为 6%，方差为 0.04，某资产与市场协方差为 0.01，预期超额收益为 2%。假定无摩擦且可自由借贷。对市场组合增加少量该资产、用无风险借款融资，推导夏普比率变化方向，并解释与 CAPM 的关系。
 
-[看解析](answers.md#r3-m06-02) · [本章](chapters/M06.md)
+[看解析](answers.md#r3-m06-02) · [本章](README.md#m06-组合风险与capm)
 
 ### R3-M07-02
 <!-- question:R3-M07-02 -->
 
 已知经营 β 为 0.9，债务 β 为 0.3，D/E 为 1，T 为 20%。假定税盾现值为 TD、税盾 β 等于债务 β。根据价值加权的 β 恒等式推导股权 β。若误将债务 β 置零，市场溢价 5% 时股权成本偏多少？
 
-[看解析](answers.md#r3-m07-02) · [本章](chapters/M07.md)
+[看解析](answers.md#r3-m07-02) · [本章](README.md#m07-项目资本成本与wacc)
 
 ### R3-M08-02
 <!-- question:R3-M08-02 -->
 
 同一时点，某稳定企业 EV 为下一年 NOPAT 的 15 倍，WACC 为 8%，新增资本回报率 10%。反推报价隐含的永续增长率和再投资率。若增长上限为 2%，同一风险、回报率下支持几倍？
 
-[看解析](answers.md#r3-m08-02) · [本章](chapters/M08.md)
+[看解析](answers.md#r3-m08-02) · [本章](README.md#m08-企业估值与终值)
 
 ### R3-M09-02
 <!-- question:R3-M09-02 -->
 
 一年期企业清算时经营现金为 50 或 140 万元，债务到期应付 80 万元。先假设无摩擦，再假设仅在低状态先损失处置费 10 万元。列两状态债股支付，说明复制何时失效。若两状态今天每单位状态支付的价格分别为 0.3 和 0.6 元，价值损失多少？
 
-[看解析](answers.md#r3-m09-02) · [本章](chapters/M09.md)
+[看解析](answers.md#r3-m09-02) · [本章](README.md#m09-资本结构与apv)
 
 ### R3-M10-02
 <!-- question:R3-M10-02 -->
 
 两类公司现有资产分别值 100 或 60 万元，概率各半，风险中性。只能发行新股筹 20 万元或放弃。项目价值 25 万元，双方都知道。先按两类都会发股的猜想报价，检验两类原股东是否愿意，解释信息差是否必然阻止投资。
 
-[看解析](answers.md#r3-m10-02) · [本章](chapters/M10.md)
+[看解析](answers.md#r3-m10-02) · [本章](README.md#m10-融资与信息不对称)
 
 ### R3-M11-02
 <!-- question:R3-M11-02 -->
 
 每股下期可用盈利 4 元，必要回报 10%，新增投资回报 6%，稳定增长率为留存率乘新增回报。比较全部派发与留存一半的价值，推导留存有利的条件。若新增回报升到 22% 且仍留存一半，原式能否直接用？
 
-[看解析](answers.md#r3-m11-02) · [本章](chapters/M11.md)
+[看解析](answers.md#r3-m11-02) · [本章](README.md#m11-股利与回购)
 
 ### R3-M12-02
 <!-- question:R3-M12-02 -->
 
 某月初现金 40 万元，始终需保留 15 万元。第 3 天采购付 70，第 8 天工资付 30，第 10 天预计回款 100，第 12 天需付 20，均为万元。若回款中 40 延至次月，比较两种情形的峰值和月末借款余额。可随借随还，忽略利息，期初无借款。
 
-[看解析](answers.md#r3-m12-02) · [本章](chapters/M12.md)
+[看解析](answers.md#r3-m12-02) · [本章](README.md#m12-营运资本管理)
 
 ### R3-M13-02
 <!-- question:R3-M13-02 -->
 
 A non-dividend-paying stock is 80, with terminal values 100 and 60. K=85, R=1.05. Price a European put and recover the call by parity. What if the low payoff becomes 90 while other inputs stay fixed?
 
-[看解析](answers.md#r3-m13-02) · [本章](chapters/M13.md)
+[看解析](answers.md#r3-m13-02) · [本章](README.md#m13-实物期权)
 
 ### R3-M14-02
 <!-- question:R3-M14-02 -->
 
 A has 40 shares worth 8 each. B has 20 worth 5 each. Assume stand-alone prices, net synergy of 20 and no financing effects. Let x be the number of new A shares offered per B share. Derive the exchange-ratio range and test 0.8.
 
-[看解析](answers.md#r3-m14-02) · [本章](chapters/M14.md)
+[看解析](answers.md#r3-m14-02) · [本章](README.md#m14-并购与协同)

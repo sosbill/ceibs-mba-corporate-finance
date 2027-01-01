@@ -76,20 +76,7 @@
   "rounds": {
     "R1": {
       "text_files": [
-        "round-1/chapters/M01.md",
-        "round-1/chapters/M02.md",
-        "round-1/chapters/M03.md",
-        "round-1/chapters/M04.md",
-        "round-1/chapters/M05.md",
-        "round-1/chapters/M06.md",
-        "round-1/chapters/M07.md",
-        "round-1/chapters/M08.md",
-        "round-1/chapters/M09.md",
-        "round-1/chapters/M10.md",
-        "round-1/chapters/M11.md",
-        "round-1/chapters/M12.md",
-        "round-1/chapters/M13.md",
-        "round-1/chapters/M14.md"
+        "round-1/README.md"
       ],
       "exercise_files": [
         "round-1/exercises.md"
@@ -99,8 +86,8 @@
       ],
       "time_minutes": {
         "read": [
-          42,
-          58
+          36,
+          53
         ],
         "exercises": [
           56,
@@ -111,30 +98,14 @@
           56
         ],
         "projects": [
-          15,
-          25
+          5,
+          10
         ]
-      },
-      "case_files": [
-        "round-1/gym.md"
-      ]
+      }
     },
     "R2": {
       "text_files": [
-        "round-2/chapters/M01.md",
-        "round-2/chapters/M02.md",
-        "round-2/chapters/M03.md",
-        "round-2/chapters/M04.md",
-        "round-2/chapters/M05.md",
-        "round-2/chapters/M06.md",
-        "round-2/chapters/M07.md",
-        "round-2/chapters/M08.md",
-        "round-2/chapters/M09.md",
-        "round-2/chapters/M10.md",
-        "round-2/chapters/M11.md",
-        "round-2/chapters/M12.md",
-        "round-2/chapters/M13.md",
-        "round-2/chapters/M14.md"
+        "round-2/README.md"
       ],
       "exercise_files": [
         "round-2/exercises.md"
@@ -144,8 +115,8 @@
       ],
       "time_minutes": {
         "read": [
-          121,
-          195
+          113,
+          188
         ],
         "exercises": [
           168,
@@ -156,30 +127,14 @@
           140
         ],
         "projects": [
-          30,
-          45
+          10,
+          15
         ]
-      },
-      "case_files": [
-        "round-2/gym.md"
-      ]
+      }
     },
     "R3": {
       "text_files": [
-        "round-3/chapters/M01.md",
-        "round-3/chapters/M02.md",
-        "round-3/chapters/M03.md",
-        "round-3/chapters/M04.md",
-        "round-3/chapters/M05.md",
-        "round-3/chapters/M06.md",
-        "round-3/chapters/M07.md",
-        "round-3/chapters/M08.md",
-        "round-3/chapters/M09.md",
-        "round-3/chapters/M10.md",
-        "round-3/chapters/M11.md",
-        "round-3/chapters/M12.md",
-        "round-3/chapters/M13.md",
-        "round-3/chapters/M14.md"
+        "round-3/README.md"
       ],
       "exercise_files": [
         "round-3/exercises.md"
@@ -189,8 +144,8 @@
       ],
       "time_minutes": {
         "read": [
-          205,
-          355
+          198,
+          346
         ],
         "exercises": [
           387,
@@ -201,13 +156,10 @@
           260
         ],
         "projects": [
-          105,
-          170
+          80,
+          130
         ]
-      },
-      "case_files": [
-        "round-3/gym.md"
-      ]
+      }
     }
   },
   "sources": [

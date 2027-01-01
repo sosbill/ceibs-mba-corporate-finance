@@ -18,7 +18,7 @@ A publisher reports net income of 36 and depreciation of 8. Receivables rose by 
 
 </details>
 
-[看解析](answers.md#r2-m01-01) · [本章](chapters/M01.md)
+[看解析](answers.md#r2-m01-01) · [本章](README.md#m01-股东价值与三张表)
 
 ### R2-M02-01
 <!-- question:R2-M02-01 -->
@@ -32,7 +32,7 @@ A software vendor offers identical service for 37 today or eight quarterly payme
 
 </details>
 
-[看解析](answers.md#r2-m02-01) · [本章](chapters/M02.md)
+[看解析](answers.md#r2-m02-01) · [本章](README.md#m02-时间价值与利率)
 
 ### R2-M03-01
 <!-- question:R2-M03-01 -->
@@ -46,7 +46,7 @@ A default-free bond has three years left to maturity, a face value of RMB 1,000 
 
 </details>
 
-[看解析](answers.md#r2-m03-01) · [本章](chapters/M03.md)
+[看解析](answers.md#r2-m03-01) · [本章](README.md#m03-债券与股票定价)
 
 ### R2-M04-01
 <!-- question:R2-M04-01 -->
@@ -60,7 +60,7 @@ Two mutually exclusive one-year exhibitions compete for the same venue. A costs 
 
 </details>
 
-[看解析](answers.md#r2-m04-01) · [本章](chapters/M04.md)
+[看解析](answers.md#r2-m04-01) · [本章](README.md#m04-投资决策规则)
 
 ### R2-M05-01
 <!-- question:R2-M05-01 -->
@@ -74,7 +74,7 @@ A machine costs 96 today, depreciates straight-line to zero over two years, save
 
 </details>
 
-[看解析](answers.md#r2-m05-01) · [本章](chapters/M05.md)
+[看解析](answers.md#r2-m05-01) · [本章](README.md#m05-增量现金流)
 
 ### R2-M06-01
 <!-- question:R2-M06-01 -->
@@ -88,7 +88,7 @@ An equally weighted two-stock portfolio has constituent annual return volatiliti
 
 </details>
 
-[看解析](answers.md#r2-m06-01) · [本章](chapters/M06.md)
+[看解析](answers.md#r2-m06-01) · [本章](README.md#m06-组合风险与capm)
 
 ### R2-M07-01
 <!-- question:R2-M07-01 -->
@@ -102,7 +102,7 @@ A peer has an equity beta of 1.4 and a debt-to-equity ratio of 0.5. The project 
 
 </details>
 
-[看解析](answers.md#r2-m07-01) · [本章](chapters/M07.md)
+[看解析](answers.md#r2-m07-01) · [本章](README.md#m07-项目资本成本与wacc)
 
 ### R2-M08-01
 <!-- question:R2-M08-01 -->
@@ -116,7 +116,7 @@ A group forecasts year-end FCFF of 38 and 41 for the next two years, followed by
 
 </details>
 
-[看解析](answers.md#r2-m08-01) · [本章](chapters/M08.md)
+[看解析](answers.md#r2-m08-01) · [本章](README.md#m08-企业估值与终值)
 
 ### R2-M09-01
 <!-- question:R2-M09-01 -->
@@ -130,7 +130,7 @@ In a frictionless, no-tax MM setting, the required asset return is 11%, the cost
 
 </details>
 
-[看解析](answers.md#r2-m09-01) · [本章](chapters/M09.md)
+[看解析](answers.md#r2-m09-01) · [本章](README.md#m09-资本结构与apv)
 
 ### R2-M10-01
 <!-- question:R2-M10-01 -->
@@ -144,7 +144,7 @@ An IPO sells three million primary shares and 500,000 secondary shares at RMB 8 
 
 </details>
 
-[看解析](answers.md#r2-m10-01) · [本章](chapters/M10.md)
+[看解析](answers.md#r2-m10-01) · [本章](README.md#m10-融资与信息不对称)
 
 ### R2-M11-01
 <!-- question:R2-M11-01 -->
@@ -158,7 +158,7 @@ Equity is worth RMB 9 million, including RMB 1.8 million available for immediate
 
 </details>
 
-[看解析](answers.md#r2-m11-01) · [本章](chapters/M11.md)
+[看解析](answers.md#r2-m11-01) · [本章](README.md#m11-股利与回购)
 
 ### R2-M12-01
 <!-- question:R2-M12-01 -->
@@ -172,21 +172,21 @@ Annual credit sales are 7,300, cost of goods sold is 4,380 and credit purchases 
 
 </details>
 
-[看解析](answers.md#r2-m12-01) · [本章](chapters/M12.md)
+[看解析](answers.md#r2-m12-01) · [本章](README.md#m12-营运资本管理)
 
 ### R2-M13-01
 <!-- question:R2-M13-01 -->
 
 At t=1 you can pay 70 for an asset worth 115 or 50. The risk-neutral up probability is 30% and the risk-free rate is 8%. Pay 11 today for the right or walk away?
 
-[看解析](answers.md#r2-m13-01) · [本章](chapters/M13.md)
+[看解析](answers.md#r2-m13-01) · [本章](README.md#m13-实物期权)
 
 ### R2-M14-01
 <!-- question:R2-M14-01 -->
 
 An unlevered target is worth 90. Annual after-tax savings of 4 start at t=2 forever. Use 8%. Pay integration costs of 6 now. Should you bid 128 in cash?
 
-[看解析](answers.md#r2-m14-01) · [本章](chapters/M14.md)
+[看解析](answers.md#r2-m14-01) · [本章](README.md#m14-并购与协同)
 
 
 ## Retest
@@ -196,95 +196,95 @@ An unlevered target is worth 90. Annual after-tax savings of 4 start at t=2 fore
 
 零售商当年销售 200 万元，销售成本 110，付现经营费用 30，折旧 12。应收减少 9，存货增加 7，应付货款增加 2。无税、利息、坏账及其他项目。用直接法和间接法分别求经营现金流。
 
-[看解析](answers.md#r2-m01-02) · [本章](chapters/M01.md)
+[看解析](answers.md#r2-m01-02) · [本章](README.md#m01-股东价值与三张表)
 
 ### R2-M02-02
 <!-- question:R2-M02-02 -->
 
 某许可证在第 3、4、5、6 年末各付 3 万元，年折现率 5%。求今天成本。若四笔都提前一年，成本变化多少？
 
-[看解析](answers.md#r2-m02-02) · [本章](chapters/M02.md)
+[看解析](answers.md#r2-m02-02) · [本章](README.md#m02-时间价值与利率)
 
 ### R2-M03-02
 <!-- question:R2-M03-02 -->
 
 预期普通股第一、二年末分别分配每股 2 元、3 元，此后股利每年增长 5%，所需年回报率 12%。稳定期首笔股利是多少？第二年末除息价和今天股价分别多少？
 
-[看解析](answers.md#r2-m03-02) · [本章](chapters/M03.md)
+[看解析](answers.md#r2-m03-02) · [本章](README.md#m03-债券与股票定价)
 
 ### R2-M04-02
 <!-- question:R2-M04-02 -->
 
 一台设备今天付 80 万元，第一、二年末净收 45 和 50 万元。给定年门槛 8%，计算 NPV、IRR，并判断若门槛变为 13% 是否投资。
 
-[看解析](answers.md#r2-m04-02) · [本章](chapters/M04.md)
+[看解析](answers.md#r2-m04-02) · [本章](README.md#m04-投资决策规则)
 
 ### R2-M05-02
 <!-- question:R2-M05-02 -->
 
 新线今天花 120 万，直线折旧两年至零，无残值。每年末增加付现成本扣除后的收入 75 万，同时老线每年损失 8 万贡献毛利。调研费 5 万已付不可退。今天另占用 6 万营运资金，期末全部回收。税率 25%，年折现率 10%。求净现值。
 
-[看解析](answers.md#r2-m05-02) · [本章](chapters/M05.md)
+[看解析](answers.md#r2-m05-02) · [本章](README.md#m05-增量现金流)
 
 ### R2-M06-02
 <!-- question:R2-M06-02 -->
 
 市场年波动率 15%。股票年波动率 30%，与市场相关系数 0.6。组合把 70% 投入该股，余款存入无风险账户。无风险年率 3%，市场风险溢价 5%。求股票 β、组合波动率和组合 CAPM 回报。
 
-[看解析](answers.md#r2-m06-02) · [本章](chapters/M06.md)
+[看解析](answers.md#r2-m06-02) · [本章](README.md#m06-组合风险与capm)
 
 ### R2-M07-02
 <!-- question:R2-M07-02 -->
 
 某项目目标债务与股权市值分别为 30、70 万，账面值各 50 万。股权 β 已按目标结构调整为 1.5，无风险利率 3%，市场预期回报 9%，税前借款成本 6%，税率 25%。比较正确 WACC 与按账面值加权的结果。
 
-[看解析](answers.md#r2-m07-02) · [本章](chapters/M07.md)
+[看解析](answers.md#r2-m07-02) · [本章](README.md#m07-项目资本成本与wacc)
 
 ### R2-M08-02
 <!-- question:R2-M08-02 -->
 
 目标公司明年合并 EBITDA 为 65 万元，归母净利润为 30 万。可比公司当前 EV 除以明年 EBITDA 为 7 倍，当前归母普通股市值除以明年归母净利润为 12 倍。目标公司多余现金 20 万，债务市值 100 万，少数股东权益市值 15 万。求两条路径的归母普通股价值。
 
-[看解析](answers.md#r2-m08-02) · [本章](chapters/M08.md)
+[看解析](answers.md#r2-m08-02) · [本章](README.md#m08-企业估值与终值)
 
 ### R2-M09-02
 <!-- question:R2-M09-02 -->
 
 项目无杠杆净现值为 −3 万元。新增两年期贷款 160 万元，按市价年利率 5% 发放，每年末付息，最后还本。税率 25%，可充分抵税，税盾按 5% 折现，今天另付税后费用 1 万元。求调整净现值与决策。
 
-[看解析](answers.md#r2-m09-02) · [本章](chapters/M09.md)
+[看解析](answers.md#r2-m09-02) · [本章](README.md#m09-资本结构与apv)
 
 ### R2-M10-02
 <!-- question:R2-M10-02 -->
 
 每 3 股按 6 元配 1 股，含权价 14 元。无税费、新信息或项目净增益，配股全额认购，权利可交易。求理论除权价、每股老股权利价值，以及持有 90 股者卖权后的合计财富。
 
-[看解析](answers.md#r2-m10-02) · [本章](chapters/M10.md)
+[看解析](answers.md#r2-m10-02) · [本章](README.md#m10-融资与信息不对称)
 
 ### R2-M11-02
 <!-- question:R2-M11-02 -->
 
 净利润 85 万元，折旧 12，资本支出 30，经营性净营运资本减少 8，新增借款 5，归还本金 20。无其他调整，无期初闲钱，需新增现金储备 10。求 FCFE 与最多可考虑派发的现金。
 
-[看解析](answers.md#r2-m11-02) · [本章](chapters/M11.md)
+[看解析](answers.md#r2-m11-02) · [本章](README.md#m11-股利与回购)
 
 ### R2-M12-02
 <!-- question:R2-M12-02 -->
 
 供应商条件为 1/10, net 40，银行有效年利率 10%，一年 365 天，无手续费且可借款。以 100 元账单比较两方案在第 40 天的成本并求放弃折扣的有效年化成本。
 
-[看解析](answers.md#r2-m12-02) · [本章](chapters/M12.md)
+[看解析](answers.md#r2-m12-02) · [本章](README.md#m12-营运资本管理)
 
 ### R2-M13-02
 <!-- question:R2-M13-02 -->
 
 A plant pays either 35 or 5 at year-end. Salvage is 20 instead of operating. Assume equally likely risk-neutral states, known before action, and a 10% risk-free rate. Value flexibility alone.
 
-[看解析](answers.md#r2-m13-02) · [本章](chapters/M13.md)
+[看解析](answers.md#r2-m13-02) · [本章](README.md#m13-实物期权)
 
 ### R2-M14-02
 <!-- question:R2-M14-02 -->
 
 Operating assets are worth 420. The firm also has debt of 120 and excess cash of 15. Net synergy is 24. The seller asks 344 for all shares. Compute the ceiling and recommend a response.
 
-[看解析](answers.md#r2-m14-02) · [本章](chapters/M14.md)
+[看解析](answers.md#r2-m14-02) · [本章](README.md#m14-并购与协同)
