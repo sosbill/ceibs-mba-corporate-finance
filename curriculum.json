@@ -1,0 +1,625 @@
+{
+  "schema_version": 1,
+  "subject": "Corporate Finance · MBA 公司金融",
+  "modules": [
+    {
+      "id": "M01",
+      "title": "股东价值与三张表",
+      "required": true
+    },
+    {
+      "id": "M02",
+      "title": "时间价值与利率",
+      "required": true
+    },
+    {
+      "id": "M03",
+      "title": "债券与股票定价",
+      "required": true
+    },
+    {
+      "id": "M04",
+      "title": "投资决策规则",
+      "required": true
+    },
+    {
+      "id": "M05",
+      "title": "增量现金流",
+      "required": true
+    },
+    {
+      "id": "M06",
+      "title": "风险、组合与 CAPM",
+      "required": true
+    },
+    {
+      "id": "M07",
+      "title": "项目 WACC",
+      "required": true
+    },
+    {
+      "id": "M08",
+      "title": "企业估值与终值",
+      "required": true
+    },
+    {
+      "id": "M09",
+      "title": "资本结构与 APV",
+      "required": true
+    },
+    {
+      "id": "M10",
+      "title": "融资与信息不对称",
+      "required": true
+    },
+    {
+      "id": "M11",
+      "title": "股利与回购",
+      "required": true
+    },
+    {
+      "id": "M12",
+      "title": "营运资本与短期融资",
+      "required": true
+    },
+    {
+      "id": "M13",
+      "title": "实物期权与决策树",
+      "required": false
+    },
+    {
+      "id": "M14",
+      "title": "并购与协同分配",
+      "required": false
+    }
+  ],
+  "rounds": {
+    "R1": {
+      "text_files": [
+        "round-1/chapters/M01.md",
+        "round-1/chapters/M02.md",
+        "round-1/chapters/M03.md",
+        "round-1/chapters/M04.md",
+        "round-1/chapters/M05.md",
+        "round-1/chapters/M06.md",
+        "round-1/chapters/M07.md",
+        "round-1/chapters/M08.md",
+        "round-1/chapters/M09.md",
+        "round-1/chapters/M10.md",
+        "round-1/chapters/M11.md",
+        "round-1/chapters/M12.md",
+        "round-1/chapters/M13.md",
+        "round-1/chapters/M14.md"
+      ],
+      "exercise_files": [
+        "round-1/exercises.md"
+      ],
+      "answer_files": [
+        "round-1/answers.md"
+      ],
+      "time_minutes": {
+        "read": [
+          42,
+          56
+        ],
+        "exercises": [
+          56,
+          98
+        ],
+        "review": [
+          28,
+          56
+        ],
+        "projects": [
+          5,
+          10
+        ]
+      }
+    },
+    "R2": {
+      "text_files": [
+        "round-2/chapters/M01.md",
+        "round-2/chapters/M02.md",
+        "round-2/chapters/M03.md",
+        "round-2/chapters/M04.md",
+        "round-2/chapters/M05.md",
+        "round-2/chapters/M06.md",
+        "round-2/chapters/M07.md",
+        "round-2/chapters/M08.md",
+        "round-2/chapters/M09.md",
+        "round-2/chapters/M10.md",
+        "round-2/chapters/M11.md",
+        "round-2/chapters/M12.md",
+        "round-2/chapters/M13.md",
+        "round-2/chapters/M14.md"
+      ],
+      "exercise_files": [
+        "round-2/exercises.md"
+      ],
+      "answer_files": [
+        "round-2/answers.md"
+      ],
+      "time_minutes": {
+        "read": [
+          111,
+          182
+        ],
+        "exercises": [
+          168,
+          280
+        ],
+        "review": [
+          84,
+          140
+        ],
+        "projects": [
+          10,
+          15
+        ]
+      }
+    },
+    "R3": {
+      "text_files": [
+        "round-3/chapters/M01.md",
+        "round-3/chapters/M02.md",
+        "round-3/chapters/M03.md",
+        "round-3/chapters/M04.md",
+        "round-3/chapters/M05.md",
+        "round-3/chapters/M06.md",
+        "round-3/chapters/M07.md",
+        "round-3/chapters/M08.md",
+        "round-3/chapters/M09.md",
+        "round-3/chapters/M10.md",
+        "round-3/chapters/M11.md",
+        "round-3/chapters/M12.md",
+        "round-3/chapters/M13.md",
+        "round-3/chapters/M14.md"
+      ],
+      "exercise_files": [
+        "round-3/exercises.md"
+      ],
+      "answer_files": [
+        "round-3/answers.md"
+      ],
+      "time_minutes": {
+        "read": [
+          196,
+          336
+        ],
+        "exercises": [
+          387,
+          555
+        ],
+        "review": [
+          142,
+          260
+        ],
+        "projects": [
+          80,
+          130
+        ]
+      }
+    }
+  },
+  "sources": [
+    {
+      "id": "S01",
+      "title": "MBA Program Core Courses",
+      "author": "CEIBS",
+      "type": "课程定位",
+      "url": "https://www.ceibs.edu/mba/curriculum",
+      "verified": "verified",
+      "checked_date": "2027-01-02",
+      "modules": [
+        "M01",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M10"
+      ],
+      "level": "英文 · 入门 · 全程",
+      "note": "Finance and Accounting 栏，核对四个方向及选修课边界。官网动态页"
+    },
+    {
+      "id": "S02",
+      "title": "中欧 MBA 核心课程",
+      "author": "中欧国际工商学院",
+      "type": "课程定位",
+      "url": "https://cn.ceibs.edu/mba/curriculum",
+      "verified": "verified",
+      "checked_date": "2027-01-02",
+      "modules": [
+        "M01",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M10"
+      ],
+      "level": "中文 · 入门 · 全程",
+      "note": "与英文版对读，核对投融资与市场的表述。官网动态页"
+    },
+    {
+      "id": "S03",
+      "title": "MBA Academic Calendar",
+      "author": "CEIBS",
+      "type": "学期安排",
+      "url": "https://www.ceibs.edu/mba/academic-calendar",
+      "verified": "verified",
+      "checked_date": "2027-01-02",
+      "modules": [
+        "M01"
+      ],
+      "level": "英文 · 入门 · R1",
+      "note": "Term 2 栏，查课程先后顺序。实际日程以本届为准"
+    },
+    {
+      "id": "S04",
+      "title": "Fang (Frank) Yu · Teaching",
+      "author": "CEIBS / Fang Yu",
+      "type": "教学履历",
+      "url": "https://www.ceibs.edu/facultyCV/fyu/index.htm",
+      "verified": "verified",
+      "checked_date": "2027-01-02",
+      "modules": [
+        "M01"
+      ],
+      "level": "英文 · 入门 · R1",
+      "note": "Teaching 一栏列出 MBA 公司金融教学经历。未确认本届任课人"
+    },
+    {
+      "id": "S05",
+      "title": "CEOs with daughters make kinder, gentler bosses?",
+      "author": "CEIBS / Cronqvist 与 Yu 的研究介绍",
+      "type": "治理选读",
+      "url": "https://www.ceibs.edu/node/10987",
+      "verified": "verified",
+      "checked_date": "2027-01-02",
+      "modules": [
+        "M01",
+        "M04",
+        "M11"
+      ],
+      "level": "英文 · 中级 · 全程",
+      "note": "2015 年校方文章。配合三轮治理讨论区分观察结果和管理决策"
+    },
+    {
+      "id": "S06",
+      "title": "Corporate Finance",
+      "author": "Berk、DeMarzo / Pearson",
+      "type": "教材",
+      "url": "https://www.pearson.com/en-us/subject-catalog/p/corporate-finance/P200000009791/9780137845026",
+      "verified": "verified",
+      "checked_date": "2027-01-02",
+      "modules": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M14"
+      ],
+      "level": "英文 · 中级 · 全程",
+      "note": "第 6 版。按下表 B 列查具体章节。出版方目录可查，完整教材需另取"
+    },
+    {
+      "id": "S07",
+      "title": "Principles of Corporate Finance",
+      "author": "Brealey、Myers、Allen、Edmans / McGraw Hill",
+      "type": "教材",
+      "url": "https://www.mheducation.com/highered/product/Principles-of-Corporate-Finance-Brealey.html?viewOption=student",
+      "verified": "verified",
+      "checked_date": "2027-01-02",
+      "modules": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M14"
+      ],
+      "level": "英文 · 进阶 · R2–3",
+      "note": "2025 Release。按 P 列查章，优先对照资本预算、杠杆与并购。目录公开，书另取"
+    },
+    {
+      "id": "S08",
+      "title": "Principles of Finance · Index",
+      "author": "Dahlquist、Knight / OpenStax",
+      "type": "开放教材",
+      "url": "https://openstax.org/books/principles-finance/pages/index",
+      "verified": "verified",
+      "checked_date": "2027-01-02",
+      "modules": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M09",
+        "M12"
+      ],
+      "level": "英文 · 入门 · R1–2",
+      "note": "2022。用索引查陌生术语，进入对应章节先读例题"
+    },
+    {
+      "id": "S09",
+      "title": "Finance Theory I · Video Lectures and Slides",
+      "author": "Andrew Lo / MIT Sloan",
+      "type": "公开课",
+      "url": "https://live.ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/video-lectures-and-slides/",
+      "verified": "verified",
+      "checked_date": "2027-01-02",
+      "modules": [
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M13"
+      ],
+      "level": "英文 · 中级 · R1–3",
+      "note": "2008 秋。按主题选 PV、Fixed Income、Equities、CAPM、Capital Budgeting、Options"
+    },
+    {
+      "id": "S10",
+      "title": "Finance Theory II · Lecture Notes",
+      "author": "Dirk Jenter、Katharina Lewellen / MIT Sloan",
+      "type": "公开讲义",
+      "url": "https://ocw.mit.edu/courses/15-402-finance-theory-ii-spring-2003/pages/lecture-notes/",
+      "verified": "verified",
+      "checked_date": "2027-01-02",
+      "modules": [
+        "M05",
+        "M07",
+        "M08",
+        "M09",
+        "M10",
+        "M13"
+      ],
+      "level": "英文 · 进阶 · R2–3",
+      "note": "2003 春。第 4、5、8 讲资本结构，12 讲 FCF，14 讲 WACC 与 APV，19 讲期权，21 讲估值"
+    },
+    {
+      "id": "S11",
+      "title": "Corporate Finance Class",
+      "author": "Aswath Damodaran / NYU Stern",
+      "type": "公开课",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/corpfin.html",
+      "verified": "verified",
+      "checked_date": "2027-01-02",
+      "modules": [
+        "M01",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M10",
+        "M11"
+      ],
+      "level": "英文 · 中级 · 全程",
+      "note": "动态课程主页，26 节课，含项目、计算表与录像入口"
+    },
+    {
+      "id": "S12",
+      "title": "Corporate Finance Lecture Notes",
+      "author": "Aswath Damodaran / NYU Stern",
+      "type": "公开讲义",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/cflect.htm",
+      "verified": "verified",
+      "checked_date": "2027-01-02",
+      "modules": [
+        "M01",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M10",
+        "M11"
+      ],
+      "level": "英文 · 中级 · R1–2",
+      "note": "2026 春版。第一包 1–15 节看目标与投资，第二包 16–26 节看融资、分配、估值"
+    },
+    {
+      "id": "S13",
+      "title": "Corporate Finance Problem Sets",
+      "author": "Aswath Damodaran / NYU Stern",
+      "type": "分题练习",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/cfprset.htm",
+      "verified": "verified",
+      "checked_date": "2027-01-02",
+      "modules": [
+        "M01",
+        "M02",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M10",
+        "M11"
+      ],
+      "level": "英文 · 中级 · R2",
+      "note": "滚动页面。题组 2、3、4 依次练现值、风险、投资。5–7 融资，8–9 分配，10 估值"
+    },
+    {
+      "id": "S14",
+      "title": "Corporate Finance Exams & Quizzes",
+      "author": "Aswath Damodaran / NYU Stern",
+      "type": "校外试题",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/cfprob0.html",
+      "verified": "verified",
+      "checked_date": "2027-01-02",
+      "modules": [
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M11"
+      ],
+      "level": "英文 · 进阶 · R3",
+      "note": "历年汇编。抽一套做完再读解答，不据此猜中欧题型"
+    },
+    {
+      "id": "S15",
+      "title": "Finance Theory I · Exams",
+      "author": "Andrew Lo / MIT Sloan",
+      "type": "校外试题",
+      "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/exams/",
+      "verified": "verified",
+      "checked_date": "2027-01-02",
+      "modules": [
+        "M02",
+        "M03",
+        "M04",
+        "M06",
+        "M13"
+      ],
+      "level": "英文 · 进阶 · R2–3",
+      "note": "2008 秋课程页，含练习题与解答入口。只选本仓覆盖部分"
+    },
+    {
+      "id": "S16",
+      "title": "Calculating the Weighted Average Cost of Capital",
+      "author": "Dahlquist、Knight / OpenStax",
+      "type": "计算例题",
+      "url": "https://openstax.org/books/principles-finance/pages/17-3-calculating-the-weighted-average-cost-of-capital",
+      "verified": "verified",
+      "checked_date": "2027-01-02",
+      "modules": [
+        "M07",
+        "M09"
+      ],
+      "level": "英文 · 中级 · R2",
+      "note": "2022，第 17.3 节。核对各类资本成本及权重"
+    },
+    {
+      "id": "S17",
+      "title": "Principles of Finance · Ch. 19 Summary",
+      "author": "Dahlquist、Knight / OpenStax",
+      "type": "章节复习",
+      "url": "https://openstax.org/books/principles-finance/pages/19-summary",
+      "verified": "verified",
+      "checked_date": "2027-01-02",
+      "modules": [
+        "M05",
+        "M12"
+      ],
+      "level": "英文 · 入门 · R1–2",
+      "note": "2022，第 19 章。注意一般流动性与经营性营运资本的区别"
+    },
+    {
+      "id": "S18",
+      "title": "IAS 7 Statement of Cash Flows",
+      "author": "IFRS Foundation",
+      "type": "规范入口",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows.html/",
+      "verified": "verified",
+      "checked_date": "2027-01-02",
+      "modules": [
+        "M01",
+        "M05",
+        "M11"
+      ],
+      "level": "英文 · 进阶 · R2–3",
+      "note": "动态概览。按适用期间核对报表分类，分析用 FCFF 另行构造"
+    },
+    {
+      "id": "S19",
+      "title": "Stock Issues and Investment Policy When Firms Have Information That Investors Do Not Have",
+      "author": "Myers、Majluf / NBER",
+      "type": "论文",
+      "url": "https://www.nber.org/papers/w0884",
+      "verified": "restricted",
+      "checked_date": "2027-01-02",
+      "modules": [
+        "M09",
+        "M10"
+      ],
+      "level": "英文 · 进阶 · R3",
+      "note": "1982 年工作论文 884，后有 1984 年期刊版。检索可见摘要，直开受限，未核全文"
+    },
+    {
+      "id": "S20",
+      "title": "Apple Inc. 2024 Form 10-K",
+      "author": "Apple / SEC EDGAR",
+      "type": "年报",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm?output=1",
+      "verified": "verified",
+      "checked_date": "2027-01-02",
+      "modules": [
+        "M01",
+        "M05",
+        "M08",
+        "M11",
+        "M12"
+      ],
+      "level": "英文 · 中级 · 全程",
+      "note": "截至 2024-09-28，Item 8 现金流量表，用于分配案例"
+    },
+    {
+      "id": "S21",
+      "title": "Apple reports second quarter results",
+      "author": "Apple Newsroom",
+      "type": "公司公告",
+      "url": "https://www.apple.com/newsroom/2024/05/apple-reports-second-quarter-results/",
+      "verified": "verified",
+      "checked_date": "2027-01-02",
+      "modules": [
+        "M01",
+        "M11"
+      ],
+      "level": "英文 · 入门 · 全程",
+      "note": "2024-05-02，查董事会授权与支付口径"
+    },
+    {
+      "id": "S22",
+      "title": "Corporate Finance Readings",
+      "author": "Aswath Damodaran / NYU Stern",
+      "type": "推导选读",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/cfread.htm",
+      "verified": "verified",
+      "checked_date": "2027-01-02",
+      "modules": [
+        "M01",
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M11"
+      ],
+      "level": "英文 · 进阶 · R3",
+      "note": "滚动阅读清单。核对模型假设，表内历史数据需另查时点"
+    }
+  ]
+}
