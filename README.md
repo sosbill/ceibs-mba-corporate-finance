@@ -2,7 +2,19 @@
 
 面向中欧国际工商学院（CEIBS）全日制英文 MBA 学习者的公开自学资料。中文讲解，英文读题，按「能解释 → 会计算 → 会质疑假设」学习。
 
-**第一次来**　[从第一章开始](round-1/chapters/M01.md)　·　[14 个模块逐章对照](study/module-map.md)　·　[22 项资料与教材章节](resources/README.md)
+## 从一个决定开始
+
+周六攀岩馆排队，店长建议花 60 万元建新墙。他说每张票卖 120 元，卖 5,000 张就回本。你会签字吗？
+
+|跟着同一家店学三轮|你来做的决定|
+|---|---|
+|[第一轮 · 先别拿计算器](round-1/gym.md)|每张票能留下多少？看见发票就要计入成本吗？|
+|[第二轮 · 在纸上填四列](round-2/gym.md)|把英文题干变成三年现金流，算出每月至少要卖多少张票。|
+|[第三轮 · 回应合伙人的质疑](round-3/gym.md)|比较借款方案，判断一份能预测客流的报告值多少钱。|
+
+[动手改客流和票价](study/play.md) · [课堂式案例讨论与真实年报](study/cases.md)。三篇文章可以直接在 GitHub 展开答案，试算页下载后可离线打开。
+
+**系统学习**　[从第一章开始](round-1/chapters/M01.md)　·　[14 个模块逐章对照](study/module-map.md)　·　[22 项资料与教材章节](resources/README.md)
 
 **准备考试**　[课程范围与两晚复习安排](study/ceibs.md)　·　[英文关键词与公式](study/glossary.md)　·　[双语计算题](round-2/exercises.md)　·　[英文综合卷 A](study/transfer-exam.md)　·　[英文综合卷 B](study/mock-b.md)
 
@@ -14,11 +26,11 @@
 
 |教材与入口|学完能做什么|章节字符|认真通读|含练习与复盘|
 |---|---|---:|---:|---:|
-|[R1 识别决策](round-1/README.md) · [题](round-1/exercises.md) · [解](round-1/answers.md)|说清收钱的人、时间与风险，选择工具|11,742|42–56 分钟|2.2–3.7 小时|
-|[R2 独立建模](round-2/README.md) · [题](round-2/exercises.md) · [解](round-2/answers.md)|从英文条件列出增量现金流，算出资本成本和估值|20,954|1.9–3.0 小时|6.2–10.3 小时|
-|[R3 推导与迁移](round-3/README.md) · [题](round-3/exercises.md) · [解](round-3/answers.md)|推导结论，检验融资路径与增长假设，给出决策边界|26,342|3.3–5.6 小时|13.4–21.4 小时|
+|[R1 识别决策](round-1/README.md) · [题](round-1/exercises.md) · [解](round-1/answers.md)|说清收钱的人、时间与风险，选择工具|12,814|42–58 分钟|2.4–4.0 小时|
+|[R2 独立建模](round-2/README.md) · [题](round-2/exercises.md) · [解](round-2/answers.md)|从英文条件列出增量现金流，算出资本成本和估值|22,663|2.0–3.2 小时|6.7–11.0 小时|
+|[R3 推导与迁移](round-3/README.md) · [题](round-3/exercises.md) · [解](round-3/answers.md)|推导结论，检验融资路径与增长假设，给出决策边界|27,749|3.4–5.9 小时|14.0–22.3 小时|
 
-42 篇章节文件合计 **59,038 个字符**，含英文、公式、导航与 Markdown。分章题 84 道，另有两卷共 8 道大题和 1 项结业任务。通读约 5.8–9.6 小时，完整学习约 **22–35 小时**，每日一小时约 22–36 天。[统计口径和逐章时长](study/time.md)
+42 篇章节文件共 **63,226 个字符**，另有三篇贯穿案例 **8,738 个字符**。均含英文、公式、导航与 Markdown。84 道分章题，两卷共 8 道大题，另有 1 项结业任务。单读章节约 6.1–10.1 小时，含案例和复测约 **23.1–37.3 小时**。每天一小时约 24–38 天。[逐章统计](study/time.md)
 
 ## 从想解决的问题进入
 
@@ -48,6 +60,7 @@ python3 scripts/check_curriculum.py .
 python3 scripts/check_m01_04.py
 python3 scripts/check_m05_08.py
 python3 scripts/check_m09_12.py
+python3 scripts/check_cases.py
 python3 round-3/labs/finance.py
 ```
 

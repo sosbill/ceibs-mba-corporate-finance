@@ -1,5 +1,7 @@
 # R2 · 独立建模
 
+**上手案例**　[攀岩馆扩建 · 手算经营现金流和 NPV](gym.md)　·　[动手试算](../study/play.md)
+
 [首页](../README.md) · [中欧课程定位](../study/ceibs.md) · [主测与复测](exercises.md) · [评分详解](answers.md) · [通关标准](../study/mastery-rubric.md)
 
 按时间轴、现金流、折现率、结论四步作答。先遮住解法，亲手算完再核对。

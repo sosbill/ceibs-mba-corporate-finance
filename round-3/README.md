@@ -1,5 +1,7 @@
 # R3 · 推导与迁移
 
+**上手案例**　[攀岩馆扩建 · 反推客流门槛、融资和信息价值](gym.md)　·　[动手试算](../study/play.md)
+
 [首页](../README.md) · [中欧课程定位](../study/ceibs.md) · [主测与复测](exercises.md) · [评分详解](answers.md) · [通关标准](../study/mastery-rubric.md)
 
 先写关键假设再读推导，给每个命题找一个失效条件。完成两套综合卷与结业任务。

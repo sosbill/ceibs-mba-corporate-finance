@@ -2,7 +2,7 @@
 
 [本轮目录](README.md) · [评分规则](../study/mastery-rubric.md) · [主测](#primary) · [复测](#retest)
 
-每题 10 分。各组先做 M01–12，M13–14 为选读。无特别说明时，金额和税率均为虚构教学输入。
+每题 10 分。各组先做 M01–12，M13–14 为选读。无特别说明时，金额和税率均为虚构教学输入。未单独标注的金额使用同一货币单位。
 
 ## Primary
 
@@ -16,7 +16,7 @@
 ### R1-M02-01
 <!-- question:R1-M02-01 -->
 
-从下月底开始连续六个月付等额保费。若改为今天首付、以后每月同日付，仍共六次，正的月折现率不变。列出两组月份并判断哪组今天成本更高。
+从恰好一个月后起，每隔一个月付一次等额保费，共六次。若首笔改为今天，其余五笔也各提前一个月，正的月折现率不变。列出两组月份并判断哪组今天成本更高。
 
 [看解析](answers.md#r1-m02-01) · [本章](chapters/M02.md)
 
@@ -93,7 +93,7 @@
 ### R1-M13-01
 <!-- question:R1-M13-01 -->
 
-A store may return an unsold unit for 50 or sell it on the market. What right does it own when the market price is 35?
+A store may return an unsold unit for 50 or sell it on the market. What right does it own when the market price is 35? The right expires now. Compute the incremental payoff and explain how a fee paid earlier affects net profit.
 
 [看解析](answers.md#r1-m13-01) · [本章](chapters/M13.md)
 
@@ -201,6 +201,6 @@ A licence allows expansion only after the first-year sales report. Name the deci
 ### R1-M14-02
 <!-- question:R1-M14-02 -->
 
-The seller receives the entire net synergy in cash as a premium. Does the buyer create value for its own shareholders?
+The seller receives the entire net synergy in cash as a premium. Does the buyer create value for its own shareholders? Show the calculation and state your assumptions.
 
 [看解析](answers.md#r1-m14-02) · [本章](chapters/M14.md)

@@ -33,7 +33,7 @@
 |---|---|---|
 |M01 Operating cash flow|间接法从利润加回非现金费用，再调整经营资产负债变化等|先确认利息、税和非经营损益分类|
 |M02 Present value|PV = Σ CFₜ/(1+r)ᵗ。等额年金因子 [1−(1+r)⁻ⁿ]/r|首笔 t=1，固定利率，r=0 时因子为 n|
-|M02 Effective annual rate|EAR = (1+APR/m)ᵐ−1|一年 m 次等距复利|
+|M02 Effective annual rate|EAR = (1+APR/m)ᵐ−1|一年 m 次等距复利。EAR 计入年内复利，real rate 另扣通胀|
 |M03 Yield to maturity|债价 = 各期票息现值 + 本金现值|每期 YTM 与付息频率一致，付息日后无应计息|
 |M03 Dividend discount model|P₀ = Div₁/(rE−g)|永续稳定增长且 rE>g|
 |M04 Net present value|NPV = CF₀ + PV(未来流量)。IRR 令 NPV=0|多次变号可能有多根。互斥看可比基础上的增量|
@@ -51,5 +51,7 @@
 |M14 Acquisition premium|现金交易买方净值 = 净协同−股权溢价|已扣整合成本且无其他融资效应|
 
 **口径检查**　名义利率配名义现金流，实际利率配实际现金流。若通胀为 π，1+名义利率 = (1+实际利率)(1+π)。同理，外币收入不能直接套本币利率。电子表格常用 `=CF0+NPV(rate,CF1:CFn)` 表示等间距年末流量，单元格请换成实际地址。若支付不等间距，先写明日期和年化规则再逐笔折算。
+
+**利率别混用**　12% 的名义年报价按月复利，每月 1%，一年有效回报约 12.6825%。若物价一年上涨 3%，实际购买力增幅是 1.01¹²/1.03 − 1 ≈ 9.40%。[跟着月供案例区分报价、现值和融资利率](../round-2/chapters/M02.md)。
 
 **英文作答骨架**　*I would … because … . My calculation assumes … . The recommendation reverses if … .* 用数值替换省略处，不能只写通用结论。

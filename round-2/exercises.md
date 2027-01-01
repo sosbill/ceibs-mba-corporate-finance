@@ -2,19 +2,19 @@
 
 [本轮目录](README.md) · [评分规则](../study/mastery-rubric.md) · [主测](#primary) · [复测](#retest)
 
-每题 10 分。各组先做 M01–12，M13–14 为选读。无特别说明时，金额和税率均为虚构教学输入。
+每题 10 分。各组先做 M01–12，M13–14 为选读。无特别说明时，金额和税率均为虚构教学输入。未单独标注的金额使用同一货币单位。
 
 ## Primary
 
 ### R2-M01-01
 <!-- question:R2-M01-01 -->
 
-A publisher reports net income of 36 and depreciation of 8. Receivables rose by 12, inventory fell by 3 and trade payables fell by 5. Equipment purchases paid in cash were 28, net borrowing was 6 and dividends paid were 4. Assume no other adjustments. Classify dividends as financing. Find cash flow from operations and the net changes in cash and equity. All figures are in RMB 10,000.
+A publisher reports net income of 36 and depreciation of 8. Receivables rose by 12, inventory fell by 3 and trade payables fell by 5. Equipment purchases paid in cash were 28, net borrowing was 6 and dividends of 4 were declared and paid this year. Assume no other adjustments. Classify dividends as financing. Find cash flow from operations and the net changes in cash and equity. All figures are in RMB 10,000.
 
 <details>
 <summary>展开中文题面</summary>
 
-出版商当年净利润 36 万元，折旧 8，应收增加 12，存货减少 3，应付货款减少 5。另付现购设备 28，净借款 6，付股利 4。无其他调整，股利列筹资。求经营现金流、现金净变动、权益净变动。
+出版商当年净利润 36 万元，折旧 8，应收增加 12，存货减少 3，应付货款减少 5。另付现购设备 28，净借款 6，本年宣告并支付股利 4。无其他调整，股利列筹资。求经营现金流、现金净变动、权益净变动。
 
 </details>
 
@@ -243,7 +243,7 @@ An unlevered target is worth 90. Annual after-tax savings of 4 start at t=2 fore
 ### R2-M08-02
 <!-- question:R2-M08-02 -->
 
-目标公司明年合并 EBITDA 为 65 万元，归母净利润为 30 万。可比公司同期间 EV/EBITDA 为 7 倍、P/E 为 12 倍。目标公司多余现金 20 万，债务市值 100 万，少数股东权益市值 15 万。求两条路径的归母普通股价值。
+目标公司明年合并 EBITDA 为 65 万元，归母净利润为 30 万。可比公司当前 EV 除以明年 EBITDA 为 7 倍，当前归母普通股市值除以明年归母净利润为 12 倍。目标公司多余现金 20 万，债务市值 100 万，少数股东权益市值 15 万。求两条路径的归母普通股价值。
 
 [看解析](answers.md#r2-m08-02) · [本章](chapters/M08.md)
 

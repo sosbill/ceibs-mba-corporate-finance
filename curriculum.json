@@ -100,7 +100,7 @@
       "time_minutes": {
         "read": [
           42,
-          56
+          58
         ],
         "exercises": [
           56,
@@ -111,10 +111,13 @@
           56
         ],
         "projects": [
-          5,
-          10
+          15,
+          25
         ]
-      }
+      },
+      "case_files": [
+        "round-1/gym.md"
+      ]
     },
     "R2": {
       "text_files": [
@@ -141,8 +144,8 @@
       ],
       "time_minutes": {
         "read": [
-          111,
-          182
+          121,
+          195
         ],
         "exercises": [
           168,
@@ -153,10 +156,13 @@
           140
         ],
         "projects": [
-          10,
-          15
+          30,
+          45
         ]
-      }
+      },
+      "case_files": [
+        "round-2/gym.md"
+      ]
     },
     "R3": {
       "text_files": [
@@ -183,8 +189,8 @@
       ],
       "time_minutes": {
         "read": [
-          196,
-          336
+          205,
+          355
         ],
         "exercises": [
           387,
@@ -195,10 +201,13 @@
           260
         ],
         "projects": [
-          80,
-          130
+          105,
+          170
         ]
-      }
+      },
+      "case_files": [
+        "round-3/gym.md"
+      ]
     }
   },
   "sources": [

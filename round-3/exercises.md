@@ -2,7 +2,7 @@
 
 [本轮目录](README.md) · [评分规则](../study/mastery-rubric.md) · [主测](#primary) · [复测](#retest)
 
-每题 10 分。各组先做 M01–12，M13–14 为选读。无特别说明时，金额和税率均为虚构教学输入。
+每题 10 分。各组先做 M01–12，M13–14 为选读。无特别说明时，金额和税率均为虚构教学输入。未单独标注的金额使用同一货币单位。M13 采用无摩擦市场，可借贷及卖空，R 表示一期无风险本息因子。
 
 ## Primary
 
@@ -72,7 +72,7 @@
 ### R3-M10-01
 <!-- question:R3-M10-01 -->
 
-现有资产真实价值 150 万元，外部按 90 万元估计。新项目要筹 30 万元，项目价值 40 万元。假定外部报价不变、无成本，求新股东占比和老股东净收益，验算两方增益。若可按公平条件发行无风险债务，选择哪种方式？
+现有资产真实价值 150 万元，外部按 90 万元估计。新项目要筹 30 万元，双方均认可投产后项目未来现金流的现值为 40 万元。投资者看到发股决定后，仍把现有资产估为 90 万元，按投后总价值定价。无旧债、税费或其他成本。求新股东占比和老股东净收益，验算两方增益。若可按公平条件发行无风险债务，选择哪种方式？
 
 [看解析](answers.md#r3-m10-01) · [本章](chapters/M10.md)
 
@@ -138,7 +138,7 @@ A and B have equity values of 500 and 200. B holders receive 32% of the merged f
 ### R3-M05-02
 <!-- question:R3-M05-02 -->
 
-换机一年后停产。新机今天 150 万，旧机今天税后可卖 35 万。另占用备件资金 9 万，期末全收回。一年后新旧机器税后残值之差为 11 万。折旧差为 120 万，税率 25%，抵税可即时使用，折现率 10%。反推换机至少应节约多少税前付现成本，并解释旧机处理。
+换机一年后停产。新机今天 150 万，旧机今天税后可卖 35 万。另占用备件资金 9 万，期末全收回。一年后新机的税后残值比旧机高 11 万元，当年可抵税折旧额比旧机多 120 万元，税率 25%，抵税可即时使用，折现率 10%。反推换机至少应节约多少税前付现成本，并解释旧机处理。
 
 [看解析](answers.md#r3-m05-02) · [本章](chapters/M05.md)
 
@@ -201,6 +201,6 @@ A non-dividend-paying stock is 80, with terminal values 100 and 60. K=85, R=1.05
 ### R3-M14-02
 <!-- question:R3-M14-02 -->
 
-A has 40 shares worth 8 each. B has 20 worth 5 each. Assume stand-alone prices, net synergy of 20 and no financing effects. Derive the exchange-ratio range and test 0.8.
+A has 40 shares worth 8 each. B has 20 worth 5 each. Assume stand-alone prices, net synergy of 20 and no financing effects. Let x be the number of new A shares offered per B share. Derive the exchange-ratio range and test 0.8.
 
 [看解析](answers.md#r3-m14-02) · [本章](chapters/M14.md)
